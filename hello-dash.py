@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd 
-st.title("hello world web")
-st.write("hello world streamlit")
+st.title("hello world web by Carlos Vidal" )
 dataframe = pd.read_csv("https://raw.githubusercontent.com/adsoftsito/ciencia-datos/refs/heads/main/titanic.csv")
 st.dataframe(dataframe)
+st.write("by Carlos Vidal")
